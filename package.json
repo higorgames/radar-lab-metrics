@@ -1,0 +1,11 @@
+{
+  "name": "radar-lab-metrics",
+  "version": "0.1.0",
+  "description": "Transparent, dependency-free campaign metrics and unit economics for small digital businesses.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "exports": { ".": { "types": "./src/index.d.ts", "import": "./src/index.js" } },
+  "scripts": { "test": "node --test", "demo": "node examples/demo.js" }
+}

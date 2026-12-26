@@ -1,0 +1,15 @@
+name: Feature request
+description: Suggest a reusable metric, improvement or documentation change
+body:
+  - type: textarea
+    attributes:
+      label: Use case
+      description: What problem would this solve for developers or small teams?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Proposed behavior and example
+      description: Use synthetic examples.
+    validations:
+      required: true
